@@ -28,6 +28,10 @@ WITH_GMS := true
 TARGET_FACE_UNLOCK_SUPPORTED := true
 TARGET_SUPPORTS_BLUR := true
 TARGET_SUPPORTS_QUICK_TAP := true
+
+# Opt in to the managed Pixel presets in Display > Colors.
+TARGET_ENABLE_RR_PIXEL_COLOR_PRESETS := true
+include frameworks/base/rr/pixel-colors/enable.mk
 TARGET_INCLUDE_LIVE_WALLPAPERS := true
 
 
