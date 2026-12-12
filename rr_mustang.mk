@@ -39,6 +39,9 @@ include frameworks/base/rr/pixel-colors/enable.mk
 
 TARGET_INCLUDE_LIVE_WALLPAPERS := true
 
+# Enables Google Face Unlock (GFU)
+TARGET_SUPPORTS_GFU := true
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="mustang-user 17 CP3A.261005.005 16271449 release-keys" \
     BuildSystemDesc="generic_system_google-user 17 CP3A.261005.005 16271449 release-keys" \
