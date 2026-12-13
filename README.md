@@ -8,6 +8,6 @@
 | Pixel 10 Pro | `blazer` | `rr_blazer` |
 | Pixel 10 Pro XL | `mustang` | `rr_mustang` |
 
-## Adaptive Vibration
+## Adaptive Touch and Adaptive Vibration
 
-All three RR products opt in through `TARGET_ENABLE_RR_PIXEL_ADAPTIVE`. Follow the [firmware staging instructions](https://github.com/austineyoung2000/pixel-essentials/tree/rr-17.0/haptics) before building. The runtime is local to the build machine. Set the flag to `false` before inheriting the common product to omit Adaptive Vibration.
+All three RR products opt in through `TARGET_ENABLE_RR_PIXEL_ADAPTIVE`. Adaptive Touch uses the existing Google touch service. For Adaptive Vibration, follow the [firmware staging instructions](https://github.com/austineyoung2000/pixel-essentials/tree/rr-17.0/haptics) before building. The runtime is local to the build machine. Set the flag to `false` before inheriting the common product to omit both features.
