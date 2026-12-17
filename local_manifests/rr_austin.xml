@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!--
+    Austin Young · Resurrected Remix 17 · Pixel 10 series
+    Base: ResurrectedRemixOS/manifest @ rr-17.0
+    Install in .repo/local_manifests/ and remove overlapping local entries.
+    GMS comes from the base manifest. Private RR access remains separate.
+  -->
+
+  <!-- Sources -->
+  <remote name="austin"      fetch="https://github.com/austineyoung2000/" revision="rr-17.0" />
+  <remote name="rr-kernels"  fetch="https://github.com/LineageOS/"        revision="lineage-24.0" />
+  <remote name="rr-blobs"    fetch="https://github.com/TheMuppets/"      revision="lineage-24.0" />
+
+  <!-- RR forks · Keep the upstream checkout paths and build groups. -->
+  <extend-project name="frameworks_base"           path="frameworks/base"           remote="austin" revision="rr-17.0-test" />
+  <extend-project name="packages_apps_Settings"    path="packages/apps/Settings"    remote="austin" revision="rr-17.0-test" />
+  <extend-project name="packages_apps_Remixer"     path="packages/apps/Remixer"     remote="austin" revision="rr-17.0-test" />
+  <extend-project name="vendor_rr"                 path="vendor/rr"                 remote="austin" revision="rr-17.0-test" />
+  <extend-project name="frameworks_opt_slimrecent" path="frameworks/opt/slimrecent" remote="austin" revision="rr-17.0" />
+
+  <!-- Pixel Essentials · Enabled by the Pixel product makefiles. -->
+  <project name="pixel-essentials" path="vendor/pixel-essentials" remote="austin" revision="rr-17.0-test" />
+
+  <!-- Device trees · Shared Tensor G5 platform, phones and Fold -->
+  <project name="android_device_google_laguna" path="device/google/laguna" remote="austin" />
+  <project name="android_device_google_muzel"  path="device/google/muzel"  remote="austin" />
+  <project name="android_device_google_rango"  path="device/google/rango"  remote="austin" />
+
+  <!-- Kernel 6.6 prebuilts · Each tree provides its own 6.6 subdirectory. -->
+  <project name="android_device_google_muzel-kernels" path="device/google/muzel-kernels" remote="rr-kernels" />
+  <project name="android_device_google_rango-kernels" path="device/google/rango-kernels" remote="rr-kernels" />
+
+  <!-- Proprietary vendor trees · Pixel 10, 10 Pro, 10 Pro XL and 10 Pro Fold -->
+  <project name="proprietary_vendor_google_frankel" path="vendor/google/frankel" remote="rr-blobs" />
+  <project name="proprietary_vendor_google_blazer"  path="vendor/google/blazer"  remote="rr-blobs" />
+  <project name="proprietary_vendor_google_mustang" path="vendor/google/mustang" remote="rr-blobs" />
+  <project name="proprietary_vendor_google_rango"   path="vendor/google/rango"   remote="rr-blobs" />
+</manifest>
